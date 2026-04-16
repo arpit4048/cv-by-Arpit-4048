@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins:200|Roboto:200">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css?family=Times New Roman:300,400|Poppins:300,400,500|Garamond:200,300,400|Cambria:200,300,400|Lato:200,300|Constantia:300,400|Helvetica:200,300,400">
+    <script src="index.js" defer></script>
+    <title>Mr. Manoj Kumar</title>
+</head>
+
+<body>
+    <div class="hamburger">
+        <input type="checkbox" name="check" id="check" class="hamburger__check">
+        <label for="check" class="hamburger__label">&nbsp;</label>
+        <div class="hamburger__background">&nbsp;</div>
+        <div class="hamburger__content">
+            <ul class="hamburger__list">
+                <li class="hamburger__list-item"><a href="#profile" class="hamburger__link">Profile</a></li>
+                <li class="hamburger__list-item"><a href="#education" class="hamburger__link">Education</a></li>
+                <li class="hamburger__list-item"><a href="#experience" class="hamburger__link">Experience</a></li>
+                <li class="hamburger__list-item"><a href="#publications" class="hamburger__link">Publications</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <header class="college" id="college">
+            <ul class="college__list">
+                <li class="college__list__item"><a class="college__list__link" href="#profile">Profile</a></li>
+                <li class="college__list__item"><a class="college__list__link" href="#education">Education</a></li>
+                <li class="college__list__item"><a class="college__list__link" href="#experience">Experience</a></li>
+                <li class="college__list__item"><a class="college__list__link" href="#publications">Publications</a></li>
+            </ul>
+        </header>
+
+        <!-- ==================== PROFILE ==================== -->
+        <section class="profile" id="profile">
+            <div class="profile__container">
+                <img src="manoj_kumar.jpg" alt="profile picture" class="profile__photo">
+                <p class="profile__name">Mr. Manoj Kumar</p>
+                <p class="profile__designation">Assistant Professor – Department of Economics</p>
+                <a href="manoj_kumar.pdf" download="resume" class="btn">DOWNLOAD CV</a>
+            </div>
+            <div class="contact" id="contact">
+                <div class="contact__details">
+                    <p class="contact__heading">Contact Details</p>
+                    <div class="contact__details-address detail__container"
+                        onclick="window.open('https://maps.app.goo.gl/ADMNLWT6upkvNVmj8', '_blank')">
+                        <svg class="contact__icon">
+                            <use xlink:href="../icomoon/symbol-defs.svg#icon-location-pin"></use>
+                        </svg>
+                        <span class="contact__details__address detail">Ram Lal Anand College, University of Delhi, New Delhi – 110021</span>
+                    </div>
+                    <div class="contact__details-email detail__container"
+                        onclick="window.open('mailto:manojkumar.eco@rla.du.ac.in','emailWindow')">
+                        <svg class="contact__icon">
+                            <use xlink:href="../icomoon/symbol-defs.svg#icon-mail"></use>
+                        </svg>
+                        <span class="contact__details__email detail">manojkumar.eco@rla.du.ac.in<br>mpoonia11@gmail.com</span>
+                    </div>
+                    <div class="contact__details-phone detail__container">
+                        <svg class="contact__icon">
+                            <use xlink:href="../icomoon/symbol-defs.svg#icon-phone"></use>
+                        </svg>
+                        <span class="contact__details__phone detail">+91-8178783824</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EDUCATION ==================== -->
+        <section class="education" id="education">
+            <div class="education__heading">Education Qualification</div>
+            <div class="education__container">
+                <div class="education__1">
+                    <p class="course">PhD</p>
+                    <p class="year">Pursuing</p>
+                    <p class="institution">Delhi Technological University, Delhi</p>
+                </div>
+                <div class="education__1">
+                    <p class="course">MA / MSc</p>
+                    <p class="year">&nbsp;</p>
+                    <p class="institution">University of Rajasthan, Jaipur, Rajasthan</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== EXPERIENCE ==================== -->
+        <section class="experience" id="experience">
+            <div class="careerProfile">
+                <h3 class="careerProfile__heading">Career Profile</h3>
+                <ul class="careerProfile__list">
+                    <li><b class="-u--primary">Assistant Professor</b> – Department of Economics, Ram Lal Anand College, University of Delhi</li>
+                </ul>
+            </div>
+            
+            <div class="specialization">
+                <h3 class="specialization__heading">Areas of Specialization</h3>
+                <ul class="specialization__list">
+                    <li>Macroeconomics</li>
+                    <li>Microeconomics</li>
+                    <li>Development Economics</li>
+                    <li>Indian Economy</li>
+                </ul>
+            </div>
+            <div class="specialization subjects__taught">
+                <h3 class="specialization__heading">Subjects Taught</h3>
+                <ul class="specialization__list">
+                    <li>Principles of Macroeconomics</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== PUBLICATIONS ==================== -->
+        <section class="publications" id="publications">
+            <h2 class="heading__2 -u-ptop publications__heading">Publications</h2>
+            <ul class="publications__list">
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2022). Review: The Selected Letters of John Kenneth Galbraith, edited by Richard P. F. Holt, Cambridge University Press (2017). <em>The Indian Economic Journal (IEJ)</em>, SAGE Publication, ISSN: 00194662 (ABDC &amp; UGC CARE indexed). (Accepted &amp; In Press).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2022). Has India moved up the value-added chain in the food trade? <em>International Journal of Mechanical Engineering</em>, ISSN: 0974-5823 (Scopus indexed).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2022). Economic and financial challenges after COVID-19. <em>Neuroquantology</em>, ISSN 1303-5150 (Scopus indexed).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> Empirical Study, E-commerce and Online Shopping to Analyze Consumer Shopping Behaviour in Rural Rajasthan. <em>International Journal of Mechanical Engineering</em>, ISSN: 0974-5823 (Scopus indexed).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2021). Business Strategies During Covid-19 Pandemics and Economy – An Analysis. <em>International Journal of Mechanical Engineering</em> (Scopus indexed).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2013). WTO and Market Access to Indian Agriculture. <em>CASIRJ</em>, ISSN 2319–9202 (UGC Listed).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2013). Impact of Globalization: A Concern? <em>IRJMSH</em>, ISSN 2277–9809 (UGC Listed).</li>
+                <li><b class="-u--primary">Kumar, Manoj.</b> (2013). MGNREGA: A Step Towards Inclusive Growth. <em>CASIRJ</em>, ISSN 2319–9202 (UGC Listed).</li>
+            </ul>
+        </section>
+
+    </div>
+</body>
+
+</html>
